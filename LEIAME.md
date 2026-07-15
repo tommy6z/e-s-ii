@@ -1,9 +1,12 @@
 # Entrega - Tutorial para Desenvolvimento de APIs REST
 
 Grupo 6
-  Fábio Almeida de Siqueira
-  Luana Nosvitz Lisboa
-  Lucas Abdala Martins
+
+Fábio Almeida de Siqueira;
+
+Luana Nosvitz Lisboa e
+
+Lucas Abdala Martins.
 
 ## Conteúdo
 
