@@ -1,12 +1,24 @@
 # Entrega - Tutorial para Desenvolvimento de APIs REST
 
-Grupo: (preencher com os nomes)
+Grupo 6
+  Fábio Almeida de Siqueira
+  Luana Nosvitz Lisboa
+  Lucas Abdala Martins
 
-## Conteudo
+## Conteúdo
 
 - `junit5tutorial/` - Parte I: testes unitarios e suite de teste com JUnit 5 (Cap. 1)
 - `springtutorial/` - Partes II e III: Spring Data JPA (Cap. 2), API RESTful (Cap. 4) e
   documentacao com OpenAPI 3 / Swagger (Cap. 5)
+
+## 0. versão java
+
+sdk install java 21.0.2-tem //instalar java 21
+
+sdk use java 21.0.2-tem //definir versão como ativa na sessão
+
+sdk default java 21.0.2-tem // tornar versão padrão em todos os codespaces github
+nota: se usar github codespaces, haverá outras urls de acesso
 
 ## 1. junit5tutorial
 
